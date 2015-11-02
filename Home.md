@@ -1,3 +1,3 @@
-=TEST repository=
+#TEST repository#
 
 Welcome to the myTestRepo wiki!
